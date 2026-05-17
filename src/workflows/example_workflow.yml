@@ -1,0 +1,8 @@
+name: "example_workflow"
+steps:
+  - taskType: "notification"
+    stepNumber: 1
+  - taskType: "analysis"
+    stepNumber: 2
+  - taskType: "polygonArea"
+    stepNumber: 3
